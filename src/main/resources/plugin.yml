@@ -1,0 +1,14 @@
+name: SpawnBuilder
+version: 1.0.0
+main: dev.banksmp.spawnbuilder.SpawnBuilder
+api-version: '1.21'
+description: Paste spawn schematics without needing WorldEdit
+commands:
+  spawnbuild:
+    description: Paste and manage spawn schematics
+    usage: /spawnbuild help
+    aliases: [sbuild]
+permissions:
+  spawnbuilder.admin:
+    description: Use /spawnbuild
+    default: op
